@@ -8,6 +8,6 @@ Currently analyzing whether Steam games popularity can be predicted using XGBoos
 
 Email: andreacac2023@gmail.com
 
-Fun fact: I have two miniature dachshunds, Vienna & Ozzie.
+Fun fact: I have two miniature dachshunds and I love to ski.
 
 [View My Resume](./Andrea_Caceres_Resume_2026-.pdf)
