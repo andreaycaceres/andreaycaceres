@@ -10,4 +10,4 @@ Email: andreacac2023@gmail.com
 
 Fun fact: I have two miniature dachshunds and I love to ski.
 
-[View My Resume](./Andrea_Caceres_Updated.pdf)
+[View My Resume](./Andrea_Caceres_Resume_Updated.pdf)
