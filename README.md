@@ -1,6 +1,6 @@
 ## Andrea Caceres
 
-M.S. Data Science Candidate at CU Boulder | B.S. Statistics
+M.S. Data Science Graduate from CU Boulder | B.S. Statistics from University of Georgia
 
 Interested in data science, statistical modeling, machine learning, and analytics.
 
