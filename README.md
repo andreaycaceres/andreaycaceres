@@ -4,7 +4,7 @@ M.S. Data Science Candidate at CU Boulder | B.S. Statistics
 
 Interested in data science, statistical modeling, machine learning, and analytics.
 
-Currently analyzing whether Steam games popularity can be predicted using XGBoost and Logistic Regression.
+Recently finished analyzing whether Steam games popularity can be predicted using XGBoost and Logistic Regression.
 
 Email: andreacac2023@gmail.com
 
